@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de la persona Usuaria</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor-principal">
+    <section class="tarjeta-formulario" aria-labelledby="titulo-principal">
+
+      <!-- Encabezado del formulario -->
+      <header class="encabezado-formulario">
+        <div class="insignia-superior">Cuenta nueva</div>
+        <h1 id="titulo-principal">Registro de la persona Usuaria</h1>
+        <p class="subtitulo">
+          Completa tus datos personales para crear tu perfil y elegir tus temas de interés.
+        </p>
+      </header>
+
+      <!-- Formulario de registro -->
+      <form id="registro-formulario" class="cuerpo-formulario" action="#" method="get">
+
+        <!-- Campos de texto: Nombre y Apellido -->
+        <div class="fila-doble">
+          <div class="grupo-campo">
+            <label for="nombre">Nombre <span class="obligatorio">*</span></label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              class="campo-texto"
+              placeholder="Ej. Luis Ángel"
+              autocomplete="given-name"
+              required
+            >
+          </div>
+
+          <div class="grupo-campo">
+            <label for="apellido">Apellido <span class="obligatorio">*</span></label>
+            <input
+              type="text"
+              id="apellido"
+              name="apellido"
+              class="campo-texto"
+              placeholder="Ej. Calles Enríquez"
+              autocomplete="family-name"
+              required
+            >
+          </div>
+        </div>
+
+        <!-- Campo de texto: Correo Electrónico -->
+        <div class="grupo-campo">
+          <label for="correo">Correo Electrónico <span class="obligatorio">*</span></label>
+          <input
+            type="email"
+            id="correo"
+            name="correo"
+            class="campo-texto"
+            placeholder="usuario@ejemplo.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <!-- Campo de texto: Contraseña -->
+        <div class="grupo-campo">
+          <label for="contrasena">Contraseña <span class="obligatorio">*</span></label>
+          <input
+            type="password"
+            id="contrasena"
+            name="contrasena"
+            class="campo-texto"
+            placeholder="Mínimo 8 caracteres"
+            minlength="8"
+            autocomplete="new-password"
+            aria-describedby="ayuda-contrasena"
+            required
+          >
+          <small id="ayuda-contrasena" class="texto-ayuda">
+            Usa al menos 8 caracteres combinando letras y números.
+          </small>
+        </div>
+
+        <!-- Área de texto: Breve descripción personal -->
+        <div class="grupo-campo">
+          <label for="descripcion">Breve descripción sobre ti <span class="obligatorio">*</span></label>
+          <textarea
+            id="descripcion"
+            name="descripcion"
+            class="area-descripcion"
+            rows="4"
+            maxlength="300"
+            placeholder="Comparte una breve presentación sobre ti, tus proyectos o lo que te apasiona..."
+            required
+          ></textarea>
+          <small class="texto-ayuda">Máximo 300 caracteres.</small>
+        </div>
+
+        <!-- Conjunto de opciones (checkboxes): Intereses -->
+        <fieldset id="seccion-intereses" class="grupo-intereses">
+          <legend class="leyenda-intereses">Intereses</legend>
+          <p class="instruccion-intereses">Selecciona una o más áreas de tu interés:</p>
+
+          <div class="cuadricula-intereses">
+            <label class="opcion-interes" for="interes-tecnologia">
+              <input type="checkbox" id="interes-tecnologia" name="intereses" value="tecnologia">
+              <span>Tecnología</span>
+            </label>
+
+            <label class="opcion-interes" for="interes-arte">
+              <input type="checkbox" id="interes-arte" name="intereses" value="arte">
+              <span>Arte</span>
+            </label>
+
+            <label class="opcion-interes" for="interes-deporte">
+              <input type="checkbox" id="interes-deporte" name="intereses" value="deporte">
+              <span>Deporte</span>
+            </label>
+
+            <label class="opcion-interes" for="interes-musica">
+              <input type="checkbox" id="interes-musica" name="intereses" value="musica">
+              <span>Música</span>
+            </label>
+
+            <label class="opcion-interes" for="interes-lectura">
+              <input type="checkbox" id="interes-lectura" name="intereses" value="lectura">
+              <span>Lectura</span>
+            </label>
+
+            <label class="opcion-interes" for="interes-ciencia">
+              <input type="checkbox" id="interes-ciencia" name="intereses" value="ciencia">
+              <span>Ciencia</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Botón de envío -->
+        <button type="submit" id="btn-registrarse" class="btn-enviar">
+          Registrarse
+        </button>
+
+        <p class="nota-formulario">
+          Los campos marcados con <span class="obligatorio">*</span> son obligatorios.
+        </p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
